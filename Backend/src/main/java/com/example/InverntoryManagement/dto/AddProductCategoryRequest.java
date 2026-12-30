@@ -1,0 +1,20 @@
+
+package com.example.InverntoryManagement.dto;
+
+import jakarta.validation.constraints.NotBlank;
+import jakarta.validation.constraints.Size;
+import lombok.Data;
+
+@Data
+public class AddProductCategoryRequest {
+
+    @NotBlank(message = "Category name is required")
+    @Size(min = 3, max = 50,
+            message = "Category name must be between 3 and 50 characters")
+    private String name;
+
+    @NotBlank(message = "Category description is required")
+    @Size(max = 255,
+            message = "Category description cannot exceed 255 characters")
+    private String description;
+}

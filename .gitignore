@@ -1,0 +1,31 @@
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Backend - Java/Maven
+backend/target/
+backend/.classpath
+backend/.project
+backend/.settings/
+
+# Frontend - React/Node
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+
+# Sensitive files
+*.pem
+*.key
